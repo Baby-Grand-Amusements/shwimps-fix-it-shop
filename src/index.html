@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Help Shwimp repair six ridiculous machines in a free browser puzzle game. Match socks, fix a popcorn cart and try to keep breakfast out of orbit.">
+<title>Shwimp’s Fix-It Shop • Workshop Whirlwind</title>
+<style>
+@font-face{font-family:Fredoka;src:url(@fontfile);font-weight:700;font-display:block}
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;height:100vh;height:100dvh;background:radial-gradient(#224d61,#0a192b);display:grid;place-items:center}
+#board{position:relative;container-type:inline-size;width:min(100vw,150vh);width:min(100vw,150dvh)}
+canvas{display:block;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;width:min(100vw,150vh);width:min(100vw,150dvh);height:auto;box-shadow:0 0 60px #031224;outline:none}
+#loading{font:700 22px Fredoka,sans-serif;color:#ffdf7d;position:absolute;pointer-events:none}
+#status{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+input[type=range] {
+  appearance:none; -webkit-appearance:none; position:absolute; margin:0;
+  width:30.6%; height:10.5%; left:38.4%; transform:translateY(-50%);
+  background:transparent; touch-action:none; cursor:pointer;
+  --track:linear-gradient(to bottom,#183266,#3075aa);
+  --cap:radial-gradient(circle at 35% 20%,#fff 0 6%,transparent 8%),linear-gradient(#fff69c,#ffc121 50%,#da6e0c);
+}
+#music{top:31.25%}
+#effects{top:43.75%}
+input:focus-visible{outline:.3cqw dashed #264f85;border-radius:1.5cqw}
+input::-webkit-slider-runnable-track{
+  background:var(--track);border:.32cqw solid #182744;height:2.6cqw;border-radius:3cqw;
+}
+input::-moz-range-track{
+  background:var(--track);border:.32cqw solid #182744;height:2cqw;border-radius:3cqw;
+}
+input::-webkit-slider-thumb{
+  appearance:none;-webkit-appearance:none;
+  margin-top:-1.32cqw; width:4.6cqw; height:4.6cqw;
+  border:.33cqw solid #41202a; border-radius:50%; background:var(--cap);box-shadow:0 .27cqw #622b2066;
+}
+input::-moz-range-thumb{
+  width:4cqw;height:4cqw;border:.33cqw solid #41202a; border-radius:50%;background:var(--cap);box-shadow:0 .27cqw #622b2066;
+}
+</style>
+</head>
+<body>
+<div id="board">
+<canvas tabindex="0" width="1536" height="1024" aria-label="Shwimp’s Fix-It Shop. Repair six machines. Tap or drag parts. Tab between controls, Enter to use, H for hints, Escape for options." role="application"></canvas>
+<input id="music" type="range" min="0" max="100" aria-label="Music volume" hidden>
+<input id="effects" type="range" min="0" max="100" aria-label="Sound effects volume" hidden>
+</div>
+<div id="status" aria-live="polite"></div>
+<div id="loading">Opening the shop…</div>
+<script>const artFiles=@pictures</script>
+<script>
+@code
+</script>
+<!-- Code and asset notices
+@credits
+-->
+</body>
+</html>

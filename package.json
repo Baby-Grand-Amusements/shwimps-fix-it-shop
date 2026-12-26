@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@fontsource/fredoka": "^6.0.0",
+    "matter-js": "^0.20.0"
+  },
+  "name": "shwimps-fix-it-shop",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node --check build.cjs && npm run build"
+  },
+  "private": true,
+  "description": "Six cartoon repair puzzles starring Shwimp and Catherine. Play online or offline.",
+  "license": "MIT",
+  "repository": "github:dills122/shwimps-fix-it-shop"
+}
