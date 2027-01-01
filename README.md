@@ -1,10 +1,10 @@
 # Shwimp’s Fix-It Shop
 
-**[Play in your browser](https://dills122.github.io/shwimps-fix-it-shop/)** · [Download for offline play](https://github.com/dills122/shwimps-fix-it-shop/releases/latest/download/shwimps-fix-it-shop.html) · [Deployment status](https://github.com/dills122/shwimps-fix-it-shop/actions/workflows/pages.yml)
+**[Play in your browser](https://baby-grand-amusements.github.io/shwimps-fix-it-shop/)** · [Download for offline play](https://github.com/dills122/shwimps-fix-it-shop/releases/latest/download/shwimps-fix-it-shop.html) · [Deployment status](https://github.com/dills122/shwimps-fix-it-shop/actions/workflows/pages.yml)
 
 Shwimp has opened a repair shop. Catherine handles quality control. The confetti cannon keeps quacking.
 
-[![Dot brings a malfunctioning confetti cannon to Shwimp’s shop while Catherine looks on](docs/gameplay.png)](https://dills122.github.io/shwimps-fix-it-shop/)
+[![Dot brings a malfunctioning confetti cannon to Shwimp’s shop while Catherine looks on](docs/gameplay.png)](https://baby-grand-amusements.github.io/shwimps-fix-it-shop/)
 
 A point-and-click puzzle game inspired by early 2000s computer lab favorites. Four customers bring in six machines. There’s no timer, and you can try each repair as often as you like.
 
